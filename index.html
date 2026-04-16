@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fitness Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h1> Fitness Dashboard</h1>
+
+    <form action="add.php" method="post">
+        <input type="date" name="date" required>
+        <input type="number" name="steps" placeholder="Steps" required>
+        <input type="number" name="water" placeholder="Water (glasses)" required>
+        <input type="text" name="workout" placeholder="Workout" required>
+
+        <button type="submit">Save Record</button>
+    </form>
+
+    <a href="view.php">View Records</a>
+</div>
+
+</body>
+</html>
